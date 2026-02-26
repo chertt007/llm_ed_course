@@ -213,3 +213,13 @@ week6/*/*.jsonl
 week6/*.pth
 week6/*.joblib
 week8/*.pth
+
+# Ignore community contributions everywhere in the repo
+community-contributions/
+**/community-contributions/
+**/community_contributions/
+
+# Local editor/workspace files
+.vscode/
+.cursor/
+*.code-workspace
